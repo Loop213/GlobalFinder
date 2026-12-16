@@ -65,7 +65,7 @@ export default function LoginPage() {
   };
 
   const fillDemo = () => {
-    setEmail('admin@demo-buyerfinder.example.com');
+    setEmail('vivek2103.singh@gmail.com');
     setPassword('DemoPass123!');
     setErrors({});
   };
@@ -189,8 +189,9 @@ export default function LoginPage() {
           <div className="mt-5 rounded-lg border bg-muted/40 p-3 text-xs">
             <div className="flex items-center justify-between gap-2">
               <div>
-                <p className="font-semibold">Seeded Demo Account</p>
-                <p className="text-muted-foreground">admin@demo-buyerfinder.example.com</p>
+                <p className="font-semibold">Seeded Demo Account — Vivek Kumar</p>
+                <p className="text-muted-foreground">vivek2103.singh@gmail.com</p>
+                <p className="text-[11px] text-muted-foreground">WhatsApp &amp; Call: +91 9973545985</p>
               </div>
               <Button size="sm" variant="outline" onClick={fillDemo}>
                 Fill Demo

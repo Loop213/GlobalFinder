@@ -42,7 +42,7 @@ Production-ready, multi-tenant SaaS application for discovering international B2
    ```bash
    npm run seed
    ```
-   Demo login: `admin@demo-buyerfinder.example.com` / `DemoPass123!`
+   Demo login: `vivek2103.singh@gmail.com` / `DemoPass123!`
    *(All seeded records are explicitly flagged `isDemo: true` and use `.example.com` fictional businesses.)*
 
 4. **Run API, Worker, and Frontend**

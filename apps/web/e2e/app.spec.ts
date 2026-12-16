@@ -11,7 +11,7 @@ test.describe('Global Buyer Finder AI — Frontend E2E', () => {
     await expect(page.getByLabel(/Work Email/i)).toBeVisible();
     await expect(page.getByLabel(/Password/i)).toBeVisible();
     await page.getByRole('button', { name: /Fill Demo/i }).click();
-    await expect(page.getByLabel(/Work Email/i)).toHaveValue('admin@demo-buyerfinder.example.com');
+    await expect(page.getByLabel(/Work Email/i)).toHaveValue('vivek2103.singh@gmail.com');
   });
 
   test('renders registration page with required organization fields', async ({ page }) => {

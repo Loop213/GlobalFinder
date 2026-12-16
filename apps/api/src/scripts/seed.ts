@@ -38,8 +38,8 @@ export async function runSeed() {
     demoModeEnabled: true,
     senderCompanyDetails: {
       legalName: 'Himalayan & Tech Global Exports Pvt. Ltd.',
-      senderName: 'Aarav Sharma',
-      senderTitle: 'Head of International Business Development',
+      senderName: 'Vivek Kumar',
+      senderTitle: 'Founder & Head of International Business Development',
       physicalAddress: '100 Export Trade Tower, New Delhi 110001',
       optOutFooter:
         'Demo Compliance Notice: If you wish to opt out of future B2B messages, click unsubscribe below.',
@@ -55,10 +55,13 @@ export async function runSeed() {
   const passwordHash = await bcrypt.hash('DemoPass123!', 10);
   const adminUser = await User.create({
     organizationId: org._id,
-    name: 'Aarav Sharma (Demo Admin)',
-    email: 'admin@demo-buyerfinder.example.com',
+    name: 'Vivek Kumar',
+    email: 'vivek2103.singh@gmail.com',
     passwordHash,
     role: 'org_admin',
+    jobTitle: 'Founder & International Business Development',
+    phone: '+91 9973545985 (WhatsApp & Call)',
+    timezone: 'Asia/Kolkata',
     emailVerified: true,
   });
 
@@ -316,7 +319,7 @@ export async function runSeed() {
       length: 'medium',
       subject: 'Wholesale Partnership: {{productName}} for {{companyName}}',
       bodyText:
-        'Hello {{contactName}},\n\nWe noticed {{companyName}} serves customers in {{country}} and wanted to introduce our {{productName}} wholesale program.\n\nWould you like us to share our latest wholesale catalogue and MOQ pricing?\n\nBest regards,\nAarav Sharma',
+        'Hello {{contactName}},\n\nWe noticed {{companyName}} serves customers in {{country}} and wanted to introduce our {{productName}} wholesale program.\n\nWould you like us to share our latest wholesale catalogue and MOQ pricing?\n\nBest regards,\nVivek Kumar\nWhatsApp & Call: +91 9973545985',
       bodyHtml:
         '<p>Hello {{contactName}},</p><p>We noticed {{companyName}} serves customers in {{country}} and wanted to introduce our {{productName}} wholesale program.</p><p>Would you like us to share our latest wholesale catalogue and MOQ pricing?</p>',
       variables: ['contactName', 'companyName', 'country', 'productName'],
@@ -374,7 +377,7 @@ export async function runSeed() {
     isDemo: true,
   });
 
-  console.log('[Seed] Completed! Demo login: admin@demo-buyerfinder.example.com / DemoPass123!');
+  console.log('[Seed] Completed! Demo login: vivek2103.singh@gmail.com / DemoPass123!');
   await disconnectDatabase();
 }
 
