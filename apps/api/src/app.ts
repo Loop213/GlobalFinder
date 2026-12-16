@@ -28,7 +28,13 @@ export function createApp() {
   app.set('trust proxy', 1);
   app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }));
 
-  const allowedOrigins = env.CORS_ORIGINS.split(',').map((s) => s.trim()).filter(Boolean);
+  const allowedOrigins = Array.from(
+    new Set(
+      [...env.CORS_ORIGINS.split(','), env.FRONTEND_URL]
+        .map((s) => s.trim().replace(/\/$/, ''))
+        .filter(Boolean)
+    )
+  );
   app.use(
     cors({
       origin: (origin, callback) => {
