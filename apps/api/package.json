@@ -59,6 +59,6 @@
     "supertest": "^7.0.0",
     "ts-jest": "^29.2.6",
     "tsx": "^4.19.3",
-    "typescript": "^5.7.3"
+    "typescript": "5.9.3"
   }
 }
