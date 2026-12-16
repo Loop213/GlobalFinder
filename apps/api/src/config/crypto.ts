@@ -4,7 +4,10 @@ import { env } from './env';
 const ALGORITHM = 'aes-256-gcm';
 
 function getKeyBuffer(): Buffer {
-  return Buffer.from(env.ENCRYPTION_KEY, 'hex');
+  if (/^[0-9a-fA-F]{64}$/.test(env.ENCRYPTION_KEY)) {
+    return Buffer.from(env.ENCRYPTION_KEY, 'hex');
+  }
+  return crypto.createHash('sha256').update(env.ENCRYPTION_KEY).digest();
 }
 
 /**

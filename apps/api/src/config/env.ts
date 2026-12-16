@@ -27,7 +27,7 @@ const envSchema = z.object({
   JWT_REFRESH_EXPIRES_IN: z.string().default('7d'),
   ENCRYPTION_KEY: z
     .string()
-    .length(64)
+    .min(16)
     .default('0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef'),
   CORS_ORIGINS: z.string().default('http://localhost:3000'),
   GOOGLE_CLIENT_ID: z.string().optional().default(''),
