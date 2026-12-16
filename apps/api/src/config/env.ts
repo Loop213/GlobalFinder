@@ -29,7 +29,9 @@ const envSchema = z.object({
     .string()
     .min(16)
     .default('0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef'),
-  CORS_ORIGINS: z.string().default('http://localhost:3000'),
+  CORS_ORIGINS: z
+    .string()
+    .default('http://localhost:3000,https://global-finder-l2x6.vercel.app'),
   GOOGLE_CLIENT_ID: z.string().optional().default(''),
   GOOGLE_CLIENT_SECRET: z.string().optional().default(''),
   GOOGLE_AUTH_REDIRECT_URI: z

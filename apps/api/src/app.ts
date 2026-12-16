@@ -30,7 +30,11 @@ export function createApp() {
 
   const allowedOrigins = Array.from(
     new Set(
-      [...env.CORS_ORIGINS.split(','), env.FRONTEND_URL]
+      [
+        ...env.CORS_ORIGINS.split(','),
+        env.FRONTEND_URL,
+        'https://global-finder-l2x6.vercel.app',
+      ]
         .map((s) => s.trim().replace(/\/$/, ''))
         .filter(Boolean)
     )
